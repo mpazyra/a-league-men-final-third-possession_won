@@ -2,8 +2,8 @@
   A-League Men (2018/19-2025/26) - Analytical view for scouting & Power BI.
   Requires: ALeagueScouting database and dbo.vw_aleague_final3rd_analysis view.
 
-  Note: Drafted with AI assistance; verify pos_tier thresholds and NULL handling
-  against your SQL Server load and report slides before committing.
+  Note: Query structure drafted with AI assistance and manually reviewed against
+  report slides. Non-commercial portfolio project using FotMob reference data.
 */
 
 USE ALeagueScouting;
