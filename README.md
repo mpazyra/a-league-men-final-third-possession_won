@@ -34,4 +34,4 @@ Examines whether possession won in the final third relates to regular-season lea
 ## Data, Scope & Transparency
 * Scope: Regular-season macro screening layer based on normalized final-third recoveries, not event-level tracking or xG.
 * Data source: Reference statistics from FotMob; non-commercial portfolio project.
-* AI & verification: Code and query structures were drafted with AI assistance and manually verified for data hygiene, edge cases, and statistical logic.[cite: 2, 3, 4, 5, 6, 7, 13, 14]
+* AI & verification: Code and query structures were drafted with AI assistance and manually verified for data hygiene, edge cases, and statistical logic.
