@@ -1,7 +1,7 @@
-# a-league-men-final-third-possession
 Final-third ball recoveries vs. normalized regular-season standings in A-League Men (2018/19–2025/26) using FotMob data.
 # Final-Third Recoveries & League Performance — A-League Men (2018/19–2025/26)
-
+**Personal & portfolio use only.** Independent sports analytics project; no raw source datasets are redistributed in this repository, and the project is not affiliated with, endorsed by, or licensed from third-party data providers.
+Final-third ball recoveries vs. normalized regular-season standings in A-League Men (2018/19–2025/26) using FotMob data.
 Examines whether possession won in the final third relates to regular-season league performance in the Australian A-League Men across 2018/19–2025/26. Because league sizes varied across seasons, table positions were normalized (`0.0` to `1.0` scale) to keep comparisons consistent.
 
 ## Key Takeaways
