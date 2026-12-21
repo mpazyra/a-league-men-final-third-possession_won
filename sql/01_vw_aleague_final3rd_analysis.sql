@@ -1,6 +1,5 @@
 /*
   A-League Men (2018/19-2025/26) - Analytical view for scouting & Power BI.
-  Base table: dbo.aleague_reg_season_18_26_ready (verify exact table/schema name).
 
   Note: Drafted with AI assistance; verify pos_tier thresholds and NULL handling
   against your SQL Server load and report slides before committing.
